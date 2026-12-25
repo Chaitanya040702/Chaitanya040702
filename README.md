@@ -59,6 +59,8 @@ A popular practice file labels list prices as sales. On real sales, store format
 
 <sub>Practice projects on public data, built with AI help. Not client work.</sub>
 
+**In progress:** [Can a free AI model sort customer messages better than a simple one?](https://github.com/Chaitanya040702/llm-vs-classic-ml-triage) The simple model scores 93% on 770 messages. The open-source LLM test runs next.
+
 ## What I can help with
 
 - **Check a sales file:** repeated orders, missing values and totals that don't add up, with the exact rows to fix
