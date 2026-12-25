@@ -1,6 +1,8 @@
-<img src="assets/banner.png" alt="I check the numbers before you act on them. Chaitanya Prajapati, data analyst in Delhi NCR." width="100%">
+# Chaitanya Prajapati
 
-Data analyst in Delhi NCR. I find the errors in business data, then turn it into reports and dashboards people can act on. [Message me on LinkedIn](https://www.linkedin.com/in/chaitanyaprajapati0407/).
+**Data analyst, New Delhi.** I turn messy business data into decisions: forecasting, customer analytics and data quality checks, using Python, SQL, Excel and Power BI.
+
+[LinkedIn](https://www.linkedin.com/in/chaitanyaprajapati0407/) &nbsp;|&nbsp; Open to data analyst and business analyst roles, and freelance projects
 
 ## Projects
 
