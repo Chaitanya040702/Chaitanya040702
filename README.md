@@ -4,11 +4,25 @@
 
 [LinkedIn](https://www.linkedin.com/in/chaitanyaprajapati0407/) &nbsp;|&nbsp; Open to data analyst and business analyst roles, and freelance projects
 
-## Projects
-
-Click a picture to open the project.
+## Featured projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Chaitanya040702/hotel-cancellation-forecasting"><img src="assets/hotel.png" alt="Weekly hotel cancellations, forecast against actual" width="100%"></a>
+<br>
+<b><a href="https://github.com/Chaitanya040702/hotel-cancellation-forecasting">Hotel cancellation forecasting</a></b><br>
+Predicts cancellations at booking time and simulates how many rooms two hotels could resell. Catches 7 columns that leak the answer.<br>
+<sub>Python · scikit-learn · simulation</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Chaitanya040702/nyc-airbnb-pricing"><img src="assets/airbnb.png" alt="Map of fair Airbnb prices across New York" width="100%"></a>
+<br>
+<b><a href="https://github.com/Chaitanya040702/nyc-airbnb-pricing">NYC Airbnb pricing</a></b><br>
+Fair price and range for 24,000 listings. Overpriced listings get a third fewer reviews. Includes a price check for hosts.<br>
+<sub>Python · scikit-learn · quantile models</sub>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Chaitanya040702/customer-retention-analysis"><img src="assets/customer-retention.png" alt="Customer retention dashboard" width="100%"></a>
@@ -41,27 +55,11 @@ Sorts 90% of support messages by itself, 95% correctly, and hands the rest to a 
 <sub>Python · machine learning</sub>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Chaitanya040702/grocery-store-sales-analysis"><img src="assets/grocery-stores.png" alt="Grocery store sales dashboard" width="100%"></a>
-<br>
-<b><a href="https://github.com/Chaitanya040702/grocery-store-sales-analysis">Grocery store sales</a></b><br>
-A popular practice file labels list prices as sales. On real sales, store format matters most.<br>
-<sub>Python · data checking</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Chaitanya040702/prime-video-catalogue-analysis"><img src="assets/prime-catalogue.png" alt="Amazon Prime catalogue dashboard" width="100%"></a>
-<br>
-<b><a href="https://github.com/Chaitanya040702/prime-video-catalogue-analysis">Prime Video catalogue</a></b><br>
-9,668 titles, 81% movies, and a clear note on what the data can't answer.<br>
-<sub>Python · Kaggle data</sub>
-</td>
-</tr>
 </table>
 
-<sub>Practice projects on public data, built with AI help. Not client work.</sub>
+**More:** [Grocery store sales](https://github.com/Chaitanya040702/grocery-store-sales-analysis) (a practice file where "Sales" is really list price) · [Prime Video catalogue](https://github.com/Chaitanya040702/prime-video-catalogue-analysis) (what 9,668 titles show, and what the data can't) · [LLM vs simple model](https://github.com/Chaitanya040702/llm-vs-classic-ml-triage) (in progress)
 
-**In progress:** [Can a free AI model sort customer messages better than a simple one?](https://github.com/Chaitanya040702/llm-vs-classic-ml-triage) The simple model scores 93% on 770 messages. The open-source LLM test runs next.
+<sub>Practice projects on public data, built with AI help. Not client work.</sub>
 
 ## What I can help with
 
