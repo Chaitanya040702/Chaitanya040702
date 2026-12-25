@@ -1,66 +1,58 @@
-<a href="https://chaitanya040702.github.io/Chaitanya040702/"><img src="assets/banner.png" alt="I check the numbers before you act on them. Chaitanya Prajapati, data analyst in Delhi NCR." width="100%"></a>
+<img src="assets/banner.png" alt="I check the numbers before you act on them. Chaitanya Prajapati, data analyst in Delhi NCR." width="100%">
 
-<p><a href="https://chaitanya040702.github.io/Chaitanya040702/"><b>Visit my portfolio website</b></a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/chaitanyaprajapati0407/">Message me on LinkedIn</a></p>
-
-Data analyst in Delhi NCR. I find the errors in business data, then turn it into reports and dashboards people can act on.
+Data analyst in Delhi NCR. I find the errors in business data, then turn it into reports and dashboards people can act on. [Message me on LinkedIn](https://www.linkedin.com/in/chaitanyaprajapati0407/).
 
 ## Projects
 
-Click a picture to open the live dashboard.
+Click a picture to open the project.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/customer-retention.html"><img src="assets/customer-retention.png" alt="Customer retention dashboard" width="100%"></a>
-
-<b>Who keeps buying from an online shop?</b><br>
-8% of customers bring in half of sales, and 595 repeat customers have gone quiet.<br>
-<sub>Python, SQL, Excel</sub><br>
-<a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/customer-retention.html">Open dashboard</a> &nbsp;|&nbsp; <a href="https://github.com/Chaitanya040702/SQL_Data_Exploratory_Project">Code</a>
+<a href="https://github.com/Chaitanya040702/customer-retention-analysis"><img src="assets/customer-retention.png" alt="Customer retention dashboard" width="100%"></a>
+<br>
+<b><a href="https://github.com/Chaitanya040702/customer-retention-analysis">Customer retention analysis</a></b><br>
+8% of an online shop's customers bring in half its sales, and 595 repeat customers have gone quiet.<br>
+<sub>Python · SQL · Excel</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/adidas-sales.html"><img src="assets/adidas-sales.png" alt="Corrected Adidas sales dashboard" width="100%"></a>
-
-<b>Adidas US sales, corrected</b><br>
+<a href="https://github.com/Chaitanya040702/adidas-sales-correction"><img src="assets/adidas-sales.png" alt="Corrected Adidas sales dashboard" width="100%"></a>
+<br>
+<b><a href="https://github.com/Chaitanya040702/adidas-sales-correction">Adidas sales, corrected</a></b><br>
 The file says $900M. Price × units says $120M, and online turns out to be the biggest channel.<br>
-<sub>Python, data checking</sub><br>
-<a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/adidas-sales.html">Open dashboard</a> &nbsp;|&nbsp; <a href="https://github.com/Chaitanya040702/ADIDAS_Sales_Analysis">Code</a>
+<sub>Python · data checking</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Chaitanya040702/SQL_Data_Exploratory_Project/tree/main/other-projects/sales-file-checker"><img src="assets/checker.png" alt="Sales file checker output" width="100%"></a>
-
-<b>Sales file checker</b><br>
+<a href="https://github.com/Chaitanya040702/sales-file-checker"><img src="assets/checker.png" alt="Sales file checker output" width="100%"></a>
+<br>
+<b><a href="https://github.com/Chaitanya040702/sales-file-checker">Sales file checker</a></b><br>
 Finds repeated rows, missing values and wrong totals, and lists the exact rows to fix.<br>
-<sub>Python</sub><br>
-<a href="https://github.com/Chaitanya040702/SQL_Data_Exploratory_Project/tree/main/other-projects/sales-file-checker">Code</a>
+<sub>Python</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Chaitanya040702/SQL_Data_Exploratory_Project/tree/main/other-projects/customer-message-sorter"><img src="assets/message-sorter.png" alt="Message sorter accuracy chart" width="100%"></a>
-
-<b>Customer message sorter</b><br>
+<a href="https://github.com/Chaitanya040702/customer-message-sorter"><img src="assets/message-sorter.png" alt="Message sorter accuracy chart" width="100%"></a>
+<br>
+<b><a href="https://github.com/Chaitanya040702/customer-message-sorter">Customer message sorter</a></b><br>
 Sorts 90% of support messages by itself, 95% correctly, and hands the rest to a person.<br>
-<sub>Python, machine learning</sub><br>
-<a href="https://github.com/Chaitanya040702/SQL_Data_Exploratory_Project/tree/main/other-projects/customer-message-sorter">Code</a>
+<sub>Python · machine learning</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/grocery-stores.html"><img src="assets/grocery-stores.png" alt="Grocery store sales dashboard" width="100%"></a>
-
-<b>Which grocery stores sell more, and why</b><br>
+<a href="https://github.com/Chaitanya040702/grocery-store-sales-analysis"><img src="assets/grocery-stores.png" alt="Grocery store sales dashboard" width="100%"></a>
+<br>
+<b><a href="https://github.com/Chaitanya040702/grocery-store-sales-analysis">Grocery store sales</a></b><br>
 A popular practice file labels list prices as sales. On real sales, store format matters most.<br>
-<sub>Python, data checking</sub><br>
-<a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/grocery-stores.html">Open dashboard</a> &nbsp;|&nbsp; <a href="https://github.com/Chaitanya040702/blinkit_Sales_Analysis">Code</a>
+<sub>Python · data checking</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/prime-catalogue.html"><img src="assets/prime-catalogue.png" alt="Amazon Prime catalogue dashboard" width="100%"></a>
-
-<b>What's in the Amazon Prime Video catalogue</b><br>
+<a href="https://github.com/Chaitanya040702/prime-video-catalogue-analysis"><img src="assets/prime-catalogue.png" alt="Amazon Prime catalogue dashboard" width="100%"></a>
+<br>
+<b><a href="https://github.com/Chaitanya040702/prime-video-catalogue-analysis">Prime Video catalogue</a></b><br>
 9,668 titles, 81% movies, and a clear note on what the data can't answer.<br>
-<sub>Python</sub><br>
-<a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/prime-catalogue.html">Open dashboard</a> &nbsp;|&nbsp; <a href="https://github.com/Chaitanya040702/Amazon_Prime_Dashboard">Code</a>
+<sub>Python · Kaggle data</sub>
 </td>
 </tr>
 </table>
