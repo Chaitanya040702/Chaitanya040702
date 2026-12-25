@@ -13,7 +13,7 @@ Click a picture to open the live dashboard.
 <td width="50%" valign="top">
 <a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/customer-retention.html"><img src="assets/customer-retention.png" alt="Customer retention dashboard" width="100%"></a>
 
-**Who keeps buying from an online shop?**<br>
+<b>Who keeps buying from an online shop?</b><br>
 8% of customers bring in half of sales, and 595 repeat customers have gone quiet.<br>
 <sub>Python, SQL, Excel</sub><br>
 <a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/customer-retention.html">Open dashboard</a> &nbsp;|&nbsp; <a href="https://github.com/Chaitanya040702/SQL_Data_Exploratory_Project">Code</a>
@@ -21,7 +21,7 @@ Click a picture to open the live dashboard.
 <td width="50%" valign="top">
 <a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/adidas-sales.html"><img src="assets/adidas-sales.png" alt="Corrected Adidas sales dashboard" width="100%"></a>
 
-**Adidas US sales, corrected**<br>
+<b>Adidas US sales, corrected</b><br>
 The file says $900M. Price × units says $120M, and online turns out to be the biggest channel.<br>
 <sub>Python, data checking</sub><br>
 <a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/adidas-sales.html">Open dashboard</a> &nbsp;|&nbsp; <a href="https://github.com/Chaitanya040702/ADIDAS_Sales_Analysis">Code</a>
@@ -31,7 +31,7 @@ The file says $900M. Price × units says $120M, and online turns out to be the b
 <td width="50%" valign="top">
 <a href="https://github.com/Chaitanya040702/SQL_Data_Exploratory_Project/tree/main/other-projects/sales-file-checker"><img src="assets/checker.png" alt="Sales file checker output" width="100%"></a>
 
-**Sales file checker**<br>
+<b>Sales file checker</b><br>
 Finds repeated rows, missing values and wrong totals, and lists the exact rows to fix.<br>
 <sub>Python</sub><br>
 <a href="https://github.com/Chaitanya040702/SQL_Data_Exploratory_Project/tree/main/other-projects/sales-file-checker">Code</a>
@@ -39,7 +39,7 @@ Finds repeated rows, missing values and wrong totals, and lists the exact rows t
 <td width="50%" valign="top">
 <a href="https://github.com/Chaitanya040702/SQL_Data_Exploratory_Project/tree/main/other-projects/customer-message-sorter"><img src="assets/message-sorter.png" alt="Message sorter accuracy chart" width="100%"></a>
 
-**Customer message sorter**<br>
+<b>Customer message sorter</b><br>
 Sorts 90% of support messages by itself, 95% correctly, and hands the rest to a person.<br>
 <sub>Python, machine learning</sub><br>
 <a href="https://github.com/Chaitanya040702/SQL_Data_Exploratory_Project/tree/main/other-projects/customer-message-sorter">Code</a>
@@ -49,7 +49,7 @@ Sorts 90% of support messages by itself, 95% correctly, and hands the rest to a 
 <td width="50%" valign="top">
 <a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/grocery-stores.html"><img src="assets/grocery-stores.png" alt="Grocery store sales dashboard" width="100%"></a>
 
-**Which grocery stores sell more, and why**<br>
+<b>Which grocery stores sell more, and why</b><br>
 A popular practice file labels list prices as sales. On real sales, store format matters most.<br>
 <sub>Python, data checking</sub><br>
 <a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/grocery-stores.html">Open dashboard</a> &nbsp;|&nbsp; <a href="https://github.com/Chaitanya040702/blinkit_Sales_Analysis">Code</a>
@@ -57,7 +57,7 @@ A popular practice file labels list prices as sales. On real sales, store format
 <td width="50%" valign="top">
 <a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/prime-catalogue.html"><img src="assets/prime-catalogue.png" alt="Amazon Prime catalogue dashboard" width="100%"></a>
 
-**What's in the Amazon Prime Video catalogue**<br>
+<b>What's in the Amazon Prime Video catalogue</b><br>
 9,668 titles, 81% movies, and a clear note on what the data can't answer.<br>
 <sub>Python</sub><br>
 <a href="https://chaitanya040702.github.io/Chaitanya040702/dashboards/prime-catalogue.html">Open dashboard</a> &nbsp;|&nbsp; <a href="https://github.com/Chaitanya040702/Amazon_Prime_Dashboard">Code</a>
