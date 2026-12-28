@@ -12,7 +12,7 @@
 <a href="https://github.com/Chaitanya040702/hotel-cancellation-forecasting"><img src="assets/hotel.png" alt="Weekly hotel cancellations, forecast against actual" width="100%"></a>
 <br>
 <b><a href="https://github.com/Chaitanya040702/hotel-cancellation-forecasting">Hotel cancellation forecasting</a></b><br>
-Predicts cancellations at booking time and simulates how many rooms two hotels could resell. Catches 7 columns that leak the answer.<br>
+Predicts cancellations at booking time and works out how many extra rooms two hotels could safely sell. Catches 7 columns that leak the answer.<br>
 <sub>Python · scikit-learn · simulation</sub>
 </td>
 <td width="50%" valign="top">
@@ -28,14 +28,14 @@ Fair price and range for 24,000 listings. Overpriced listings get a third fewer 
 <a href="https://github.com/Chaitanya040702/customer-retention-analysis"><img src="assets/customer-retention.png" alt="Customer retention dashboard" width="100%"></a>
 <br>
 <b><a href="https://github.com/Chaitanya040702/customer-retention-analysis">Customer retention analysis</a></b><br>
-8% of an online shop's customers bring in half its sales, and 595 repeat customers have gone quiet.<br>
+8% of an online shop's known customers bring in half of their sales, and 595 repeat customers have gone quiet.<br>
 <sub>Python · SQL · Excel</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Chaitanya040702/adidas-sales-correction"><img src="assets/adidas-sales.png" alt="Corrected Adidas sales dashboard" width="100%"></a>
 <br>
 <b><a href="https://github.com/Chaitanya040702/adidas-sales-correction">Adidas sales, corrected</a></b><br>
-The file says $900M. Price × units says $120M, and online turns out to be the biggest channel.<br>
+The file says $900M. Price × units says $120M, which would make online the biggest channel, not in-store.<br>
 <sub>Python · data checking</sub>
 </td>
 </tr>
