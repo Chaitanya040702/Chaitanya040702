@@ -59,8 +59,6 @@ Sorts 90% of support messages by itself, 95% correctly, and hands the rest to a 
 
 **More:** [Grocery store sales](https://github.com/Chaitanya040702/grocery-store-sales-analysis) (a practice file where "Sales" is really list price) · [Prime Video catalogue](https://github.com/Chaitanya040702/prime-video-catalogue-analysis) (what 9,668 titles show, and what the data can't) · [LLM vs simple model](https://github.com/Chaitanya040702/llm-vs-classic-ml-triage) (the simple model won, 93.0% to 87.5%)
 
-<sub>Practice projects on public data, built with AI help. Not client work.</sub>
-
 ## What I can help with
 
 - **Check a sales file:** repeated orders, missing values and totals that don't add up, with the exact rows to fix
